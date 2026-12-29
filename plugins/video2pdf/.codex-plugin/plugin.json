@@ -1,0 +1,20 @@
+{
+  "name": "video2pdf",
+  "version": "0.2.0",
+  "description": "Transforma tutoriais autorizados em guias PDF usando o Windows do usuário.",
+  "author": {
+    "name": "Video2PDF"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Video2PDF",
+    "shortDescription": "Vídeos em PDF no Windows",
+    "longDescription": "Extrai imagens e legendas no Windows, analisa os passos na conversa e salva um PDF ilustrado com índice e minutagem.",
+    "developerName": "Video2PDF",
+    "category": "Education & Research",
+    "capabilities": [
+      "Ler tutoriais autorizados",
+      "Montar guias ilustrados no Windows"
+    ]
+  }
+}
