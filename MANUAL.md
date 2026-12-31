@@ -1,4 +1,6 @@
-# Manual do Video2PDF para Windows
+# Manual do plugin Video2PDF para o Codex no Windows
+
+Prefere usar uma janela própria? Veja [como instalar o aplicativo Video2PDF para Windows](README.md#aplicativo-para-windows).
 
 ## 1. Antes de instalar
 
